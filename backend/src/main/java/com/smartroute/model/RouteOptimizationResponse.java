@@ -1,0 +1,40 @@
+package com.smartroute.model;
+
+import java.util.List;
+
+public record RouteOptimizationResponse(
+        List<Destination> distanceBasedOrder,
+        List<Destination> priorityAwareOrder,
+        double distanceBasedDistanceKm,
+        double priorityAwareDistanceKm,
+        double distanceBasedTravelMinutes,
+        double priorityAwareTravelMinutes,
+        double distanceBasedPriorityPenalty,
+        double priorityAwarePriorityPenalty,
+        int distanceBasedViolations,
+        int priorityAwareViolations,
+        String trafficLevel,
+        double trafficScore,
+        double trafficConfidence,
+        double weatherTemperatureC,
+        double weatherPrecipitationMm,
+        double weatherWindKmh,
+        double weatherPrecipitationProbability,
+        int weatherCode,
+        double weatherFactor,
+        double predictedPriorityAwareMinutes,
+        List<List<Double>> priorityAwareGeometry,
+        String googleMapsUrl,
+        String explanation,
+        double osrmBaseDurationMinutes,
+        boolean mlModelTrained,
+        String mlPredictionStatus,
+        String mlPredictionMessage,
+        MlInputFeatures mlInput,
+        Double tomtomDurationMinutes,
+        Double tomtomNoTrafficDurationMinutes,
+        Double tomtomDistanceKm,
+        Double tomtomTrafficDelayMinutes,
+        String tomtomStatus,
+        String tomtomMessage
+) {}
